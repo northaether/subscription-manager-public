@@ -1,0 +1,50 @@
+[
+  {
+    "name": "ダミー動画サービス",
+    "category": "動画・音楽",
+    "cycle": "monthly",
+    "amount": 1000,
+    "renewalDate": "2027-01-15",
+    "status": "active",
+    "autoRenew": true,
+    "paymentRoute": "Apple経由",
+    "contractUrl": "https://example.com/video/account",
+    "memo": "テストデータ"
+  },
+  {
+    "name": "ダミークラウド",
+    "category": "クラウド・ストレージ",
+    "cycle": "yearly",
+    "amount": 10000,
+    "renewalDate": "2027-06-01",
+    "status": "active",
+    "autoRenew": true,
+    "paymentRoute": "ダミーカードA",
+    "contractUrl": "https://example.com/cloud/account",
+    "memo": "テストデータ"
+  },
+  {
+    "name": "ダミーカードA",
+    "category": "クレジットカード",
+    "cycle": "yearly",
+    "amount": 5000,
+    "renewalDate": "2027-08-10",
+    "status": "active",
+    "autoRenew": true,
+    "paymentRoute": null,
+    "contractUrl": null,
+    "memo": "テストデータ"
+  },
+  {
+    "name": "ダミーフィットネス",
+    "category": "健康・フィットネス",
+    "cycle": "monthly",
+    "amount": 2000,
+    "renewalDate": null,
+    "status": "paused",
+    "autoRenew": true,
+    "paymentRoute": "ダミーカードB",
+    "contractUrl": null,
+    "memo": "テストデータ"
+  }
+]

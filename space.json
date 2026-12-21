@@ -1,0 +1,13 @@
+{
+  "description": "A subscription manager listing services with billing cycle, amount, renewal date, and category.",
+  "entry": "client/dist/index.html",
+  "name": "サブスクリプションの管理",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sabusukuripusiyonnoguan-li",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
